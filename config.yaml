@@ -1,0 +1,12 @@
+ticker: RELIANCE.NS
+start: '2015-01-01'
+end: '2025-01-01'  # exclusive
+data_dir: data
+output_dir: results
+window: 30
+seed: 42
+folds: 3
+test_fraction: 0.20
+epochs: 8
+commission_bps: 5
+slippage_bps: 3

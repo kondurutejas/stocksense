@@ -1,0 +1,11 @@
+numpy>=1.26,<3
+pandas>=2.2,<3
+yfinance>=0.2.54,<2
+ta==0.11.0
+scikit-learn>=1.5,<2
+xgboost>=2.1,<4
+torch>=2.5,<3
+plotly>=5.24,<7
+streamlit>=1.41,<2
+PyYAML>=6,<7
+pytest>=8,<10
