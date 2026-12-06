@@ -20,9 +20,9 @@ def splits(size: int, window: int, fraction: float, folds: int) -> list[tuple[st
     return result + [("Holdout", development, holdout)]
 
 
-def score(actual: pd.Series, probability: pd.Series) -> dict[str, float]:
-    """Score class probabilities at a fixed 0.5 threshold."""
-    pred = probability >= 0.5
+def score(actual: pd.Series, probability: pd.Series, threshold: float = 0.5) -> dict[str, float]:
+    """Score class probabilities at the supplied decision threshold."""
+    pred = probability >= threshold
     tn, fp, fn, tp = confusion_matrix(actual, pred, labels=[0, 1]).ravel()
     return {"Samples": len(actual), "Accuracy": accuracy_score(actual, pred),
             "Precision": precision_score(actual, pred, zero_division=0),
